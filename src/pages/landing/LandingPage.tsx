@@ -117,7 +117,7 @@ export function LandingPage() {
             </h1>
 
             <p className="mx-auto mt-8 max-w-3xl text-base leading-8 text-slate-300 sm:text-xl">
-              ElitePayX helps businesses launch secure checkout, manage settlements,
+              OnPayX helps businesses launch secure checkout, manage settlements,
               monitor risk, and scale payment operations through one clean dashboard.
             </p>
 
@@ -322,7 +322,7 @@ export function LandingPage() {
               </div>
 
               <pre className="overflow-x-auto text-sm leading-7 text-slate-300">
-                <code>{`const payment = await elitepayx.payments.create({
+                <code>{`const payment = await onpayx.payments.create({
   amount: 2500,
   currency: "USD",
   customer: "customer_id",
